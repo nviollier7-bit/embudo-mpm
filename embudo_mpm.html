@@ -106,7 +106,7 @@ var stages = [
   {name:'Ideación',      main:'#dd5c1d', dark:'#a8430f', light:'#f2895c', height:460, width:190},
   {name:'Incubación',    main:'#6631D7', dark:'#3a1690', light:'#9b7ae8', height:380, width:190},
   {name:'Piloto',        main:'#dd5c1d', dark:'#a8430f', light:'#f2895c', height:320, width:190},
-  {name:'Implementación',main:'#6631D7', dark:'#3a1690', light:'#9b7ae8', height:270, width:170},
+  {name:'Escalamiento',  main:'#6631D7', dark:'#3a1690', light:'#9b7ae8', height:270, width:170},
   {name:'Control', main:'#EBEBEB', dark:'#c9c9c9', light:'#f7f7f7', height:230, width:145, labelColor:'#999999', textDark:true, compactChip:true, iconOnlyUnit:true, padRight:8, padLeft:14}
 ];
 
@@ -159,7 +159,7 @@ var projects = [
    estado:'Efectuándose carga acelerada de documentos, mediante el ingreso de dos nuevos practicantes.<br>Proyecto B4 utilizando al 100% la plataforma, con información al día.', siguiente:'A finales de septiembre quedará completa la plataforma para comenzar con el traspaso a los proyectos',
    impactText:'HH', badges:['HH']},
 
-  {id:10, name:'Nupav', stage:1, unit:'RRHH', leader:'Gloria Bravo',
+  {id:10, name:'Nupav', stage:2, unit:'RRHH', leader:'Gloria Bravo',
    estado:'Plataforma lista, entregados los accesos', siguiente:'Prueba beta, sin datos reales, con equipo de reclutamiento',
    impactText:'HH', badges:['HH']},
 
@@ -178,11 +178,11 @@ var projects = [
    impactText:'HH / Seguridad', badges:['HH','SEGURIDAD'],
    comments:'Ya está detectando tendencias; evaluar si pasa a la etapa de Control.'},
 
-  {id:15, name:'Opusmesh', stage:1, unit:'C&M', leader:'Nicolás Viollier',
+  {id:15, name:'Opusmesh', stage:2, unit:'C&M', leader:'Nicolás Viollier',
    estado:'Armando caso piloto en proyecto Repox', siguiente:'Planificar piloto<br>Desarrollo legal',
    impactText:'PF y Seguridad', badges:['PF','SEGURIDAD']},
 
-  {id:16, name:'Bodebip', stage:2, unit:'C&M', leader:'Eric Segovia',
+  {id:16, name:'Bodebip', stage:3, unit:'C&M', leader:'Eric Segovia',
    estado:'Proveedor encontrado<br>Armado caso piloto', siguiente:'Pilotear en proyecto',
    impactText:'HH y -$$', badges:['HH','AHORRO']},
 
@@ -192,15 +192,15 @@ var projects = [
 
   {id:18, name:'Fivosh', stage:0, unit:'HSE', leader:'Soledad Campos',
    estado:'Levantamiento de dolor', siguiente:'Recibir propuesta Fivosh',
-   impactText:'Seguridad y PF', badges:['SEGURIDAD','PF'], isNew:true},
+   impactText:'Seguridad y PF', badges:['SEGURIDAD','PF']},
 
   {id:19, name:'Escuela de Riesgos', stage:1, unit:'HSE', leader:'Alexis Martel',
    estado:'Buscando proveedores', siguiente:'Crear prototipo',
-   impactText:'Seguridad y HH', badges:['SEGURIDAD','HH'], isNew:true},
+   impactText:'Seguridad y HH', badges:['SEGURIDAD','HH']},
 
   {id:21, name:'Bluetek', stage:0, unit:'HSE', leader:'Paloma Harcha',
    estado:'Se recibieron las propuestas', siguiente:'Validar la veracidad de la medición',
-   impactText:'-$$ y Seguridad', badges:['AHORRO','SEGURIDAD'], isNew:true}
+   impactText:'-$$ y Seguridad', badges:['AHORRO','SEGURIDAD']}
 ];
 
 var labelsEl = document.getElementById('faLabels');
